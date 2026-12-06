@@ -74,18 +74,12 @@ Everything profiled for AI Video Check is published on APIs.io rather than in th
 
 ### APIs (2)
 
-- [AI Video Check Account API](https://apis.io/apis/aivideocheck-net/aivideocheck-net-account-api/) — The account API from AI Video Check, for account.
-- [AI Video Check Checks API](https://apis.io/apis/aivideocheck-net/aivideocheck-net-checks-api/) — The checks API from AI Video Check, for checks.
+- [AI Video Check Account API](https://apis.io/apis/aivideocheck-net/aivideocheck-net-account-api/) — The account API from AI Video Check — 1 operation(s) for account.
+- [AI Video Check Checks API](https://apis.io/apis/aivideocheck-net/aivideocheck-net-checks-api/) — The checks API from AI Video Check — 2 operation(s) for checks.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### MCP servers (1)
-
-Model Context Protocol servers that expose the API to agents.
-
-- [aivideocheck-net-mcp.yml](https://apis.io/servers/aivideocheck-net/aivideocheck-net-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -124,12 +118,6 @@ Authentication, trust centre, and vulnerability disclosure.
 - [AI Video Check Domain Security](https://apis.io/security/aivideocheck-net/aivideocheck-net-domain-security/)
 - [AI Video Check Vulnerability Disclosure](https://apis.io/security/aivideocheck-net/aivideocheck-net-vulnerability-disclosure/)
 
-#### OAuth scopes (1)
-
-The permissions the API asks for.
-
-- [AI Video Check Scopes](https://apis.io/scopes/aivideocheck-net/aivideocheck-net-scopes/)
-
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
@@ -160,18 +148,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.8** — developing · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 66.0** — strong · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 91.7 |
-| Contract quality | 29.7 |
-| Contract governance | 22.0 |
-| Operational transparency | 40.5 |
+| Discoverability | 85.0 |
+| Contract quality | 63.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.6 |
 | Developer ergonomics | 63.6 |
-| Access clarity | 66.0 |
+| Access clarity | 60.0 |
 
-**Agent readiness 53.7** — agent-native
+**Agent readiness 54.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,12 +185,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aivideocheck-net/](https://apis.io/providers/aivideocheck-net/).
 
